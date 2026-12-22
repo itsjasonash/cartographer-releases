@@ -25,13 +25,18 @@
 - An address bar with clickable folders that also takes typed and pasted paths
 - Cut and paste for files, an Up button, New File, and Open in Terminal
 - Folders on top, and a details view that remembers its columns for each folder
+- Folder sizes in the details view, if you turn them on in the View menu
 
 **From Finder**
 
 - Favorites, tags, tabs, and spring-loaded folders
 - Icon, list, column, and gallery views, Quick Look, and a preview pane
 - Spotlight search of a folder or the whole Mac
-- Get Info, Trash, sharing, and undo for file operations
+- Get Info, sharing, and undo for file operations
+- The Trash as a folder, with Put Back, Delete Immediately, and Empty Trash
+- Compress to a zip, and extract zip, tar, and 7z archives
+- Rename several items at once: replace text, add text, or number them
+- Make Alias and Make Symbolic Link
 - iCloud Drive, OneDrive, Proton Drive and other cloud storage in the sidebar
 - Connect to Server for SMB, AFP, NFS, FTP, and WebDAV, and eject from the sidebar
 
@@ -81,7 +86,11 @@ let it look by itself; the choice is in Settings › General. What changed in ea
 | --- | --- | --- |
 | Open | ⌘O or ⌘↓ | Return |
 | Rename | Return | F2 |
+| Rename several items | Return | F2 |
 | Move to Trash | ⌘⌫ | ⌦ |
+| Delete Immediately | ⌥⌘⌫ | ⇧⌦ |
+| Empty Trash | ⇧⌘⌫ | ⇧⌘⌫ |
+| Make Alias | ⌃⌘A | ⌃⌘A |
 | Get Info | ⌘I | Alt-Return |
 | Two panes | ⌘U | ⌘U |
 | Copy / move to the other pane | F5 / F6 | F5 / F6 |
